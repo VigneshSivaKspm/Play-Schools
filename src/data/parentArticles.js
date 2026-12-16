@@ -1,0 +1,166 @@
+export const ARTICLE_CATEGORIES = [
+  'All Articles',
+  'Transitions',
+  'Play & Learning',
+  'Language & Stories',
+  'Everyday Routines',
+  'Choosing a Preschool',
+];
+
+export const PARENT_ARTICLES = [
+  {
+    id: 'first-day-preschool',
+    number: '01',
+    title: 'Preparing for the First Day of Preschool',
+    category: 'Transitions',
+    readTime: '3 min read',
+    featured: true,
+    excerpt:
+      'Gentle familiarisation, predictable goodbye rituals and open communication with educators can help little ones ease into a brand-new classroom.',
+    bg: '#FDE8DA',
+    accent: '#A64F2B',
+    image: '/assets/images/parent-resources/first-day.svg',
+    alt: 'Representative storybook illustration of a parent and child walking cheerfully towards a sunny preschool gate',
+    content: [
+      'Starting play school is a meaningful milestone for both young children and their families. Even before the first morning arrives, reading picture books about classrooms, talking warmly about friendly teachers and visiting the space together when possible can make unfamiliar rooms feel welcoming.',
+      'In the days leading up to preschool, practising calm morning routines—such as choosing a water bottle, packing a favourite comfort cloth or singing a short travel song—helps children anticipate what comes next. Predictability often brings quiet reassurance when everything else is new.',
+      'During drop-off, a brief, affectionate and predictable goodbye tends to work better than slipping away unseen. Letting your child know clearly when you will return builds trust over time. Every child adjusts at their own pace: some run straight towards the wooden blocks, while others prefer holding a grown-up\'s hand for a little longer. Sharing your child\'s familiar words, comfort habits and sleep patterns with educators supports a thoughtful, patient transition.',
+    ],
+  },
+  {
+    id: 'why-play-matters',
+    number: '02',
+    title: 'Why Play Matters in Early Childhood',
+    category: 'Play & Learning',
+    readTime: '3 min read',
+    featured: false,
+    excerpt:
+      'Play is how young minds test ideas, practise new words, solve small problems and build friendships naturally.',
+    bg: '#FFF3CC',
+    accent: '#826018',
+    image: '/assets/images/parent-resources/why-play-matters.svg',
+    alt: 'Representative storybook illustration of wooden blocks, art brushes and garden leaves',
+    content: [
+      'When adults glance at a child stacking wooden blocks or stirring sand in a bowl, it can look like simple amusement. Yet beneath that joyful absorption, young children are practising balance, testing cause and effect, negotiating turns with peers and stretching their imagination.',
+      'Play-based early learning respects how young brains and bodies naturally gather experience. Rather than sitting quietly with abstract worksheets, children learn shapes by fitting wooden pieces together, explore vocabulary during pretend kitchen play and strengthen small hand muscles by moulding soft clay.',
+      'Guided play also leaves space for curiosity without fear of making mistakes. When a block tower tumbles down, trying a wider base becomes an exciting experiment rather than a failure. Supporting unhurried, open-ended play at home and in early learning spaces nurtures curiosity, communication and confidence that carry warmly into later school years.',
+    ],
+  },
+  {
+    id: 'storytime-shared',
+    number: '03',
+    title: 'Making Storytime a Shared Experience',
+    category: 'Language & Stories',
+    readTime: '3 min read',
+    featured: false,
+    excerpt:
+      'Turning picture-book pages together invites conversation, curiosity, listening and comforting closeness every day.',
+    bg: '#ECE8FA',
+    accent: '#66548E',
+    image: '/assets/images/parent-resources/storytime.svg',
+    alt: 'Representative storybook illustration of an open picture book with stars and leaves',
+    content: [
+      'Shared storytime is rarely just about finishing every sentence on a page. For toddlers and preschoolers, lingering on an illustration to spot a tiny caterpillar, make gentle animal sounds or guess what might happen next turns reading into a lively conversation.',
+      'Children often ask to hear the same favourite storybook night after night. Repetition helps young listeners notice rhythm, anticipate familiar words and feel anchored in stories they know well. Reading in both home languages—such as Tamil and English—celebrates family voices while building joyful curiosity around words.',
+      'Even ten unhurried minutes on a floor cushion or before bedtime can become a cherished ritual. Keep books within easy reach on low shelves, let your child choose the story and follow their pace—whether they want to turn pages backwards, point at colours or act out a character\'s walk across the room.',
+    ],
+  },
+  {
+    id: 'everyday-independence',
+    number: '04',
+    title: 'Encouraging Everyday Independence',
+    category: 'Everyday Routines',
+    readTime: '3 min read',
+    featured: false,
+    excerpt:
+      'Simple daily invitations—slipping on sandals or tidying a basket—help children feel capable and included.',
+    bg: '#EAF4DA',
+    accent: '#294A37',
+    image: '/assets/images/parent-resources/independence.svg',
+    alt: 'Representative storybook illustration of neat wooden cubbies, small sandals and a woven basket',
+    content: [
+      'Young children often delight in saying, "I can do it myself!" Offering small, manageable ways to participate in everyday routines honours that growing pride without rushing them.',
+      'At home, placing a low hook for a small backpack, offering a wide cup for pouring water or inviting your child to place wooden toys back into a woven basket turns ordinary tasks into gentle practice. Allowing a few extra minutes before stepping out reduces hurry and gives little hands space to try.',
+      'Independent participation does not mean doing everything alone. Warm encouragement—"Would you like to hold the spoon while we stir?"—keeps tasks playful and collaborative. Over time, small everyday responsibilities support coordination, self-trust and familiarity with preschool routines.',
+    ],
+  },
+  {
+    id: 'express-feelings',
+    number: '05',
+    title: 'Helping Children Express Feelings',
+    category: 'Everyday Routines',
+    readTime: '3 min read',
+    featured: false,
+    excerpt:
+      'Naming emotions calmly lets children know that joy, shyness, frustration and worry are all safe to share.',
+    bg: '#FAE3E7',
+    accent: '#984B60',
+    image: '/assets/images/parent-resources/feelings.svg',
+    alt: 'Representative storybook illustration of friendly emotion clouds and warm sunbeams',
+    content: [
+      'Toddlers and young preschoolers experience big feelings long before they have big vocabularies to explain them. A sudden tear when leaving a park or frustration with a tricky puzzle is often a child\'s way of communicating overwhelm.',
+      'Gently naming emotions in everyday moments—"It looks like you feel disappointed that the blocks fell"—helps children connect bodily sensations with clear words. Picture books about characters feeling excited, nervous or calm also give families safe, playful ways to talk about emotions outside tense moments.',
+      'When caregivers respond with steady patience rather than scolding big feelings, children learn that emotions are manageable and understood. If families ever notice persistent emotional or behavioural worries, speaking with a qualified paediatrician or child development specialist provides tailored, supportive guidance.',
+    ],
+  },
+  {
+    id: 'learning-at-home',
+    number: '06',
+    title: 'Creating Simple Learning Moments at Home',
+    category: 'Play & Learning',
+    readTime: '3 min read',
+    featured: false,
+    excerpt:
+      'Kitchen spoons, garden leaves and neighbourhood walks hold endless playful invitations to count, sort and wonder.',
+    bg: '#E8F4FB',
+    accent: '#356781',
+    image: '/assets/images/parent-resources/home-learning.svg',
+    alt: 'Representative storybook illustration of kitchen bowls, fruits and colourful paper shapes',
+    content: [
+      'Meaningful early learning rarely requires expensive kits or digital flashcards. Everyday household moments are rich with playful opportunities to notice patterns, colours, textures and words together.',
+      'Sorting washed steel bowls by size, counting oranges into a basket, noticing round wheels and square tiles on an evening walk or listening for birdsong on the balcony all nurture early observation and curiosity. Singing simple Tamil and English rhymes while folding laundry turns routine chores into shared warmth.',
+      'Always keep safety in mind by choosing sturdy, age-appropriate household objects without small choking hazards, and stay close during sensory or water play. Following your child\'s natural questions keeps curiosity bright and relaxed.',
+    ],
+  },
+  {
+    id: 'questions-choosing-preschool',
+    number: '07',
+    title: 'Questions to Ask When Choosing a Preschool',
+    category: 'Choosing a Preschool',
+    readTime: '4 min read',
+    featured: false,
+    excerpt:
+      'Visiting in person helps families verify safeguarding policies, educator support, hygiene, routines and fee clarity.',
+    bg: '#FFF3CC',
+    accent: '#826018',
+    image: '/assets/images/parent-resources/choosing-school.svg',
+    alt: 'Representative storybook illustration of a checklist notebook, warm sun and schoolhouse roof',
+    content: [
+      'A thoughtful website can introduce an educational philosophy, yet choosing a real preschool always calls for an in-person visit and candid conversation with the school\'s leaders and educators.',
+      'Helpful questions include asking about adult-to-child supervision ratios in each age group, staff qualifications and safeguarding background checks, authorised arrival and pickup procedures, first-aid training and emergency response plans. Observe classroom cleanliness, natural lighting, ventilation, child-sized furniture and whether toys look sturdy and age-appropriate.',
+      'Families may also ask how educators support children who take time settling in, how allergies and snacks are managed, what daily routines look like and how parent communication happens. Finally, request a clear written breakdown of registration, tuition, activity materials and refund terms before making any commitment.',
+    ],
+  },
+  {
+    id: 'different-journeys',
+    number: '08',
+    title: 'Understanding Different Developmental Journeys',
+    category: 'Choosing a Preschool',
+    readTime: '3 min read',
+    featured: false,
+    excerpt:
+      'Every child unfolds on their own timeline; celebrating individual pace respects childhood without unfair comparisons.',
+    bg: '#EAF4DA',
+    accent: '#294A37',
+    image: '/assets/images/parent-resources/different-journeys.svg',
+    alt: 'Representative storybook illustration of diverse wildflowers blooming at different heights',
+    content: [
+      'Just as garden flowers open on different mornings, young children grow and explore skills along wonderfully varied paths. One three-year-old may chatter happily in long sentences while preferring quiet puzzles, while another climbs eagerly outdoors before warming up to group songs.',
+      'Comparing children strictly against rigid checklists or peers often creates needless worry for families and unnecessary pressure for little learners. Thoughtful early childhood environments observe each child\'s unique interests, comfort zones and ways of communicating rather than expecting everyone to look identical.',
+      'At the same time, attentive observation matters. This article shares general educational reflections only; if parents or caregivers ever have specific questions about speech, movement, hearing, vision or social development, consulting a qualified paediatrician or early childhood specialist is always the best and most caring step.',
+    ],
+  },
+];
+
+export const PARENT_ARTICLES_NOTICE =
+  'General educational content for illustration only—not medical, diagnostic or personalised developmental advice. Please consult qualified professionals regarding individual developmental or health questions.';

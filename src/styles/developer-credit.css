@@ -1,0 +1,59 @@
+:root {
+  --legendary-one-gradient: linear-gradient(
+    90deg,
+    #0066E6 0%,
+    #22C8F4 28%,
+    #65D6B1 55%,
+    #91D66A 78%,
+    #C9EE48 100%
+  );
+}
+
+.developer-credit-bar {
+  border-top: 1px solid rgba(255, 249, 239, 0.14);
+  background-color: #1D3628;
+  padding: 16px 20px;
+}
+
+.developer-credit-text {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin: 0;
+  white-space: nowrap;
+  font-family: var(--font-body);
+  font-size: clamp(0.84rem, 0.8rem + 0.16vw, 0.96rem);
+  font-weight: 600;
+  line-height: 1.4;
+  text-align: center;
+}
+
+.developer-credit-prefix {
+  color: #E2EDE6;
+}
+
+.developer-credit-link {
+  position: relative;
+  display: inline-block;
+  font-weight: 800;
+  text-decoration: none;
+  color: #65D6B1;
+  background-image: var(--legendary-one-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.developer-credit-link:hover {
+  opacity: 0.9;
+  transform: translateY(-0.5px);
+}
+
+.developer-credit-link:focus-visible {
+  outline: 2px solid #C9EE48;
+  outline-offset: 4px;
+  border-radius: 4px;
+  -webkit-text-fill-color: #C9EE48;
+}

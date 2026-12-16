@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="sunWash" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFE397" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#FFF9EF" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="warmGlow" cx="50%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#FFE397" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#FFE397" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="600" fill="#F8F1E4"/>
+  <rect width="600" height="600" fill="url(#sunWash)"/>
+  
+    <circle cx="300" cy="280" r="240" fill="url(#warmGlow)"/>
+    <rect x="65" y="95" width="470" height="310" rx="24" fill="#FFFDF8" stroke="#E5DBCC" stroke-width="3"/>
+    
+  <g transform="translate(90,140)">
+    <rect x="0" y="0" width="175" height="220" rx="12" fill="#E8C59B" stroke="#CFA06C" stroke-width="3"/>
+    <rect x="10" y="74.80000000000001" width="155" height="10" rx="4" fill="#CFA06C"/>
+    <rect x="10" y="149.60000000000002" width="155" height="10" rx="4" fill="#CFA06C"/>
+    <!-- Rainbow stacker -->
+    <path d="M28 74.80000000000001 A28 28 0 0 1 84 74.80000000000001" fill="none" stroke="#F5B28A" stroke-width="8" stroke-linecap="round"/>
+    <path d="M36 74.80000000000001 A20 20 0 0 1 76 74.80000000000001" fill="none" stroke="#FFE397" stroke-width="7" stroke-linecap="round"/>
+    <path d="M44 74.80000000000001 A12 12 0 0 1 68 74.80000000000001" fill="none" stroke="#426B50" stroke-width="6" stroke-linecap="round"/>
+    <!-- Woven baskets -->
+    <rect x="89" y="30.800000000000004" width="60" height="28" rx="6" fill="#C99B68"/>
+    <rect x="24" y="105.6" width="54" height="28" rx="6" fill="#DDD7F4"/>
+    <rect x="81" y="99" width="66" height="31" rx="6" fill="#C99B68"/>
+    <!-- Books -->
+    <rect x="26" y="167.2" width="14" height="32" rx="3" fill="#F5B28A"/>
+    <rect x="42" y="162.8" width="14" height="34" rx="3" fill="#426B50"/>
+    <rect x="58" y="171.6" width="14" height="30" rx="3" fill="#FFE397"/>
+    <rect x="74" y="165" width="14" height="33" rx="3" fill="#356781"/>
+  </g>
+    
+  <g transform="translate(500,395) scale(0.9)">
+    <ellipse cx="0" cy="0" rx="22" ry="6" fill="#483A33" opacity="0.1"/>
+    <path d="M-18 -40 H18 L14 0 H-14 Z" fill="#D47E58" rx="4"/>
+    <rect x="-20" y="-45" width="40" height="8" rx="4" fill="#E3936E"/>
+    <path d="M0 -45 C-26 -72 -32 -98 -8 -104 C2 -88 2 -68 0 -45 Z" fill="#426B50"/>
+    <path d="M0 -45 C26 -74 34 -96 10 -106 C-2 -88 -2 -68 0 -45 Z" fill="#5D8C6C"/>
+    <path d="M0 -45 C-6 -84 -10 -118 2 -124 C12 -112 10 -78 0 -45 Z" fill="#6FA37E"/>
+  </g>
+    <ellipse cx="320" cy="480" rx="215" ry="60" fill="#ECE8FA"/>
+    <ellipse cx="215" cy="470" rx="45" ry="20" fill="#F5B28A"/>
+    <ellipse cx="435" cy="475" rx="48" ry="20" fill="#FFE397"/>
+    
+  <g transform="translate(310,465) scale(1.15)">
+    <ellipse cx="0" cy="6" rx="40" ry="10" fill="#483A33" opacity="0.12"/>
+    <path d="M-34 0 C-36 -36 36 -36 34 0 Z" fill="#E5DBCC"/>
+    <path d="M-28 -78 C-28 -90 28 -90 28 -78 L34 -14 H-34 Z" fill="#66548E"/>
+    <path d="M-26 -72 C-42 -54 -38 -34 -20 -26" fill="none" stroke="#B87A52" stroke-width="12" stroke-linecap="round"/>
+    <path d="M26 -72 C42 -54 38 -34 20 -26" fill="none" stroke="#B87A52" stroke-width="12" stroke-linecap="round"/>
+    <circle cx="0" cy="-112" r="26" fill="#B87A52"/>
+    <path d="M-26 -112 A26 26 0 0 1 26 -112 C28 -126 16 -138 0 -138 C-16 -138 -28 -126 -26 -112 Z" fill="#312622"/>
+    <circle cx="0" cy="-140" r="11" fill="#312622"/>
+    <circle cx="-9" cy="-114" r="2.4" fill="#312622"/>
+    <circle cx="9" cy="-114" r="2.4" fill="#312622"/>
+    <circle cx="0" cy="-120" r="1.8" fill="#A64F2B"/>
+    <path d="M-6 -103 Q0 -97 6 -103" fill="none" stroke="#312622" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+    <!-- Open storybook held -->
+    <g transform="translate(310,415)">
+      <path d="M-42 -12 Q-20 -24 0 -10 Q20 -24 42 -12 V22 Q20 12 0 22 Q-20 12 -42 22 Z" fill="#FFFFFF" stroke="#D1C4B2" stroke-width="2.5"/>
+      <circle cx="-18" cy="2" r="7" fill="#FFE397"/>
+      <circle cx="18" cy="3" r="6" fill="#DCECC3"/>
+    </g>
+    
+  <g transform="translate(200,485) scale(1)">
+    <ellipse cx="0" cy="4" rx="30" ry="8" fill="#483A33" opacity="0.12"/>
+    <!-- Seated legs -->
+    <path d="M-22 -6 C-26 -24 26 -24 22 -6 Z" fill="#5D7E69"/>
+    <!-- Torso -->
+    <path d="M-22 -48 C-22 -56 22 -56 22 -48 L26 -10 H-26 Z" fill="#F5B28A"/>
+    <!-- Arms -->
+    <path d="M-20 -44 C-34 -32 -30 -16 -14 -14" fill="none" stroke="#D5986D" stroke-width="10" stroke-linecap="round"/>
+    <path d="M20 -44 C34 -32 30 -16 14 -14" fill="none" stroke="#D5986D" stroke-width="10" stroke-linecap="round"/>
+    <!-- Head -->
+    <circle cx="0" cy="-70" r="22" fill="#D5986D"/>
+    <path d="M-24 -70 C-24 -100 24 -100 24 -70 L24 -52 L16 -56 L-16 -56 L-24 -52 Z" fill="#312622"/>
+    <!-- Rosy cheeks & gentle smile -->
+    <circle cx="-10" cy="-66" r="3.5" fill="#E9978A" opacity="0.55"/>
+    <circle cx="10" cy="-66" r="3.5" fill="#E9978A" opacity="0.55"/>
+    <circle cx="-7" cy="-72" r="2.2" fill="#312622"/>
+    <circle cx="7" cy="-72" r="2.2" fill="#312622"/>
+    <path d="M-5 -63 Q0 -58 5 -63" fill="none" stroke="#312622" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+    
+  <g transform="translate(425,490) scale(0.96)">
+    <ellipse cx="0" cy="4" rx="30" ry="8" fill="#483A33" opacity="0.12"/>
+    <!-- Seated legs -->
+    <path d="M-22 -6 C-26 -24 26 -24 22 -6 Z" fill="#5D7E69"/>
+    <!-- Torso -->
+    <path d="M-22 -48 C-22 -56 22 -56 22 -48 L26 -10 H-26 Z" fill="#DCECC3"/>
+    <!-- Arms -->
+    <path d="M-20 -44 C-34 -32 -30 -16 -14 -14" fill="none" stroke="#E4AF86" stroke-width="10" stroke-linecap="round"/>
+    <path d="M20 -44 C34 -32 30 -16 14 -14" fill="none" stroke="#E4AF86" stroke-width="10" stroke-linecap="round"/>
+    <!-- Head -->
+    <circle cx="0" cy="-70" r="22" fill="#E4AF86"/>
+    <path d="M-22 -72 C-24 -98 24 -98 22 -72 C14 -80 -14 -80 -22 -72 Z" fill="#312622"/>
+    <!-- Rosy cheeks & gentle smile -->
+    <circle cx="-10" cy="-66" r="3.5" fill="#E9978A" opacity="0.55"/>
+    <circle cx="10" cy="-66" r="3.5" fill="#E9978A" opacity="0.55"/>
+    <circle cx="-7" cy="-72" r="2.2" fill="#312622"/>
+    <circle cx="7" cy="-72" r="2.2" fill="#312622"/>
+    <path d="M-5 -63 Q0 -58 5 -63" fill="none" stroke="#312622" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+    
+</svg>

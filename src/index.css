@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@import "aos/dist/aos.css";
+@import "./styles/globals.css";
+@import "./styles/storybook.css";
+@import "./styles/garden-illustrations.css";
+@import "./styles/organic-layouts.css";
+@import "./styles/photo-frames.css";
+@import "./styles/learning-activities.css";
+@import "./styles/scrapbook.css";
+@import "./styles/bilingual-typography.css";
+@import "./styles/animations.css";
+@import "./styles/developer-credit.css";

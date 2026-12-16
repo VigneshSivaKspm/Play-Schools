@@ -1,0 +1,32 @@
+.garden-divider-top {
+  display: block;
+  width: 100%;
+  overflow: hidden;
+  line-height: 0;
+  pointer-events: none;
+}
+
+.garden-divider-top svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.garden-zone-btn {
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease;
+}
+
+.garden-zone-btn:hover {
+  transform: translateY(-2px);
+}
+
+.garden-flower-petal {
+  cursor: pointer;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), filter 0.25s ease;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.garden-flower-petal:hover {
+  filter: brightness(0.97);
+}

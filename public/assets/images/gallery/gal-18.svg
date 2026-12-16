@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 420" width="540" height="420" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="sunWash" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFE397" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#FFF9EF" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="warmGlow" cx="50%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#FFE397" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#FFE397" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="540" height="420" fill="#E8F4FB"/>
+  <rect width="540" height="420" fill="url(#sunWash)"/>
+  
+      <rect x="0" y="310" width="540" height="110" fill="#F2E4CE"/>
+      
+  <g transform="translate(90,80)">
+    <rect x="0" y="0" width="360" height="230" rx="12" fill="#E8C59B" stroke="#CFA06C" stroke-width="3"/>
+    <rect x="10" y="78.2" width="340" height="10" rx="4" fill="#CFA06C"/>
+    <rect x="10" y="156.4" width="340" height="10" rx="4" fill="#CFA06C"/>
+    <!-- Rainbow stacker -->
+    <path d="M28 78.2 A28 28 0 0 1 84 78.2" fill="none" stroke="#F5B28A" stroke-width="8" stroke-linecap="round"/>
+    <path d="M36 78.2 A20 20 0 0 1 76 78.2" fill="none" stroke="#FFE397" stroke-width="7" stroke-linecap="round"/>
+    <path d="M44 78.2 A12 12 0 0 1 68 78.2" fill="none" stroke="#426B50" stroke-width="6" stroke-linecap="round"/>
+    <!-- Woven baskets -->
+    <rect x="274" y="32.2" width="60" height="28" rx="6" fill="#C99B68"/>
+    <rect x="24" y="110.39999999999999" width="54" height="28" rx="6" fill="#DDD7F4"/>
+    <rect x="266" y="103.5" width="66" height="31" rx="6" fill="#C99B68"/>
+    <!-- Books -->
+    <rect x="26" y="174.8" width="14" height="32" rx="3" fill="#F5B28A"/>
+    <rect x="42" y="170.2" width="14" height="34" rx="3" fill="#426B50"/>
+    <rect x="58" y="179.4" width="14" height="30" rx="3" fill="#FFE397"/>
+    <rect x="74" y="172.5" width="14" height="33" rx="3" fill="#356781"/>
+  </g>
+      
+  <g transform="translate(480,315) scale(0.95)">
+    <ellipse cx="0" cy="0" rx="22" ry="6" fill="#483A33" opacity="0.1"/>
+    <path d="M-18 -40 H18 L14 0 H-14 Z" fill="#D47E58" rx="4"/>
+    <rect x="-20" y="-45" width="40" height="8" rx="4" fill="#E3936E"/>
+    <path d="M0 -45 C-26 -72 -32 -98 -8 -104 C2 -88 2 -68 0 -45 Z" fill="#426B50"/>
+    <path d="M0 -45 C26 -74 34 -96 10 -106 C-2 -88 -2 -68 0 -45 Z" fill="#5D8C6C"/>
+    <path d="M0 -45 C-6 -84 -10 -118 2 -124 C12 -112 10 -78 0 -45 Z" fill="#6FA37E"/>
+  </g>
+    
+</svg>

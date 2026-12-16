@@ -1,0 +1,87 @@
+export const CREATIVE_ACTIVITIES = [
+  {
+    id: 'painting-colour',
+    title: 'Painting and Colour Mixing',
+    description: 'Exploring colours through suitable supervised, washable art materials.',
+    tag: 'Brush & Colour',
+    bg: '#FDE8DA',
+    textColor: '#A64F2B',
+  },
+  {
+    id: 'drawing-mark-making',
+    title: 'Drawing and Mark-Making',
+    description: 'Encouraging creative expression through chunky, age-appropriate crayons and pencils.',
+    tag: 'Lines & Shapes',
+    bg: '#FFF3CC',
+    textColor: '#826018',
+  },
+  {
+    id: 'paper-collage',
+    title: 'Paper Art and Collage',
+    description: 'Exploring shapes and textures by tearing and pasting colourful craft paper.',
+    tag: 'Paper Craft',
+    bg: '#EAF4DA',
+    textColor: '#294A37',
+  },
+  {
+    id: 'clay-modelling',
+    title: 'Clay and Modelling',
+    description: 'Creating simple coils, leaves and forms using soft, child-safe modelling clay.',
+    tag: 'Hands-On Form',
+    bg: '#ECE8FA',
+    textColor: '#66548E',
+  },
+  {
+    id: 'music-exploration',
+    title: 'Music Exploration',
+    description: 'Listening to and exploring familiar sounds, wooden shakers, bells and songs.',
+    tag: 'Rhythm & Song',
+    bg: '#E8F4FB',
+    textColor: '#356781',
+  },
+  {
+    id: 'movement-dance',
+    title: 'Movement and Dance',
+    description: 'Participating in joyful, age-appropriate movement games and rhythmic dancing.',
+    tag: 'Joyful Motion',
+    bg: '#FAE3E7',
+    textColor: '#984B60',
+  },
+  {
+    id: 'puppet-storytelling',
+    title: 'Puppet Storytelling',
+    description: 'Using simple hand-crafted fabric puppets to explore stories and imagination.',
+    tag: 'Story Stage',
+    bg: '#F8F1E4',
+    textColor: '#483A33',
+  },
+  {
+    id: 'pretend-play',
+    title: 'Pretend Play',
+    description: 'Exploring familiar everyday roles like kitchen helper, gardener or postman.',
+    tag: 'Make Believe',
+    bg: '#FDE8DA',
+    textColor: '#A64F2B',
+  },
+];
+
+export const ILLUSTRATIVE_ARTWORK_SAMPLES = [
+  {
+    id: 'art-sun',
+    title: 'Sunny Garden Collage (Illustrative Sample)',
+    caption: 'Paper cut-outs & soft tempera illustration — representative sample artwork',
+    type: 'collage-sun',
+  },
+  {
+    id: 'art-butterfly',
+    title: 'Painted Butterfly Wings (Illustrative Sample)',
+    caption: 'Symmetry colour exploration illustration — not actual enrolled pupil work',
+    type: 'painted-butterfly',
+  },
+  {
+    id: 'art-tree',
+    title: 'Finger-Print Blossom Tree (Illustrative Sample)',
+    caption: 'Seasonal botanical motif illustration — creative studio example',
+    type: 'blossom-tree',
+  },
+];

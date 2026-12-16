@@ -1,0 +1,161 @@
+:root {
+  /* LEO Play School Core Colour Tokens */
+  --color-oat-milk: #FFF9EF;
+  --color-warm-paper: #F8F1E4;
+  --color-pure-white: #FFFFFF;
+  --color-cloud-white: #FFFEFA;
+  --color-garden-green: #426B50;
+  --color-deep-woodland: #294A37;
+  --color-pistachio: #DCECC3;
+  --color-soft-apricot: #F5B28A;
+  --color-deep-apricot: #A64F2B;
+  --color-butter-yellow: #FFE397;
+  --color-golden-ochre: #826018;
+  --color-powder-lavender: #DDD7F4;
+  --color-deep-lavender: #66548E;
+  --color-sky-blue: #DCEEF8;
+  --color-deep-sky: #356781;
+  --color-strawberry-pink: #F2CDD4;
+  --color-deep-rose: #984B60;
+  --color-cocoa-brown: #483A33;
+  --color-muted-cocoa: #6F625A;
+  --color-natural-border: #E5DBCC;
+
+  /* Typography Families */
+  --font-heading: 'Baloo 2', 'Nunito Sans', system-ui, sans-serif;
+  --font-body: 'Nunito Sans', system-ui, -apple-system, sans-serif;
+  --font-handwritten: 'Patrick Hand', cursive, sans-serif;
+  --font-tamil: 'Noto Sans Tamil', 'Nunito Sans', sans-serif;
+
+  /* Layout & Spacing */
+  --max-page-width: 1920px;
+  --container-max: 1320px;
+  --header-offset: 108px;
+  --shadow-soft: 0 12px 32px -8px rgba(72, 58, 51, 0.08), 0 4px 12px -2px rgba(72, 58, 51, 0.04);
+  --shadow-card: 0 16px 40px -12px rgba(41, 74, 55, 0.1);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-body);
+    color: var(--color-cocoa-brown);
+    background-color: var(--color-oat-milk);
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--color-oat-milk);
+    color: var(--color-cocoa-brown);
+    font-family: var(--font-body);
+    font-size: clamp(1rem, 0.96rem + 0.18vw, 1.125rem);
+    line-height: 1.65;
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, h4, .font-heading {
+    font-family: var(--font-heading);
+    color: var(--color-deep-woodland);
+    line-height: 1.12;
+    letter-spacing: -0.01em;
+  }
+
+  section[id] {
+    scroll-margin-top: var(--header-offset);
+  }
+
+  button, a, input, select, textarea {
+    font-family: inherit;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-deep-apricot);
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+}
+
+.skip-to-content {
+  position: fixed;
+  top: -120px;
+  left: 16px;
+  z-index: 9999;
+  background-color: var(--color-deep-woodland);
+  color: var(--color-pure-white);
+  padding: 12px 20px;
+  border-radius: 9999px;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: var(--shadow-card);
+  transition: top 0.2s ease;
+}
+
+.skip-to-content:focus {
+  top: 16px;
+}
+
+.leo-page-shell {
+  max-width: var(--max-page-width);
+  margin-inline: auto;
+  overflow-x: clip;
+}
+
+.leo-container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: 20px;
+}
+
+@media (min-width: 640px) {
+  .leo-container {
+    padding-inline: 28px;
+  }
+}
+
+@media (min-width: 768px) {
+  .leo-container {
+    padding-inline: 40px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .leo-container {
+    padding-inline: 56px;
+  }
+}
+
+.leo-section-pad {
+  padding-block: clamp(3.5rem, 6vw, 7.5rem);
+}
+
+.leo-hero-h1 {
+  font-size: clamp(2.75rem, 2rem + 4.4vw, 6.25rem);
+  line-height: 1.02;
+  font-weight: 800;
+}
+
+.leo-section-h2 {
+  font-size: clamp(2.125rem, 1.5rem + 2.6vw, 4.375rem);
+  line-height: 1.08;
+  font-weight: 700;
+}
+
+.leo-secondary-h3 {
+  font-size: clamp(1.55rem, 1.25rem + 1.1vw, 2.5rem);
+  line-height: 1.18;
+  font-weight: 700;
+}
+
+.leo-programme-title {
+  font-size: clamp(1.5rem, 1.35rem + 0.65vw, 2.15rem);
+  line-height: 1.18;
+  font-weight: 700;
+}
+
+.font-handwritten {
+  font-family: var(--font-handwritten);
+  letter-spacing: 0.01em;
+}

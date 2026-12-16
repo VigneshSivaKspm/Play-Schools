@@ -1,0 +1,12 @@
+.tamil-text {
+  font-family: var(--font-tamil);
+  line-height: 1.7;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+.tamil-display {
+  font-family: var(--font-tamil);
+  line-height: 1.5;
+  font-weight: 600;
+}

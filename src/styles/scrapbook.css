@@ -1,0 +1,36 @@
+.scrapbook-polaroid {
+  background-color: var(--color-cloud-white);
+  border: 1.5px solid var(--color-natural-border);
+  border-radius: 22px;
+  padding: 16px;
+  box-shadow: 0 14px 28px -10px rgba(72, 58, 51, 0.12);
+  position: relative;
+}
+
+.scrapbook-tape {
+  position: absolute;
+  top: -10px;
+  left: 50%;
+  transform: translateX(-50%) rotate(-2deg);
+  width: 78px;
+  height: 22px;
+  background-color: rgba(255, 227, 151, 0.85);
+  border: 1px solid rgba(130, 96, 24, 0.2);
+  border-radius: 3px;
+  pointer-events: none;
+}
+
+.scrapbook-tilt-left {
+  transform: rotate(-1.2deg);
+}
+
+.scrapbook-tilt-right {
+  transform: rotate(1.2deg);
+}
+
+@media (max-width: 767px) {
+  .scrapbook-tilt-left,
+  .scrapbook-tilt-right {
+    transform: none;
+  }
+}

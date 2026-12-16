@@ -1,0 +1,80 @@
+.organic-panel {
+  border-radius: 28px;
+  border: 1.5px solid var(--color-natural-border);
+  box-shadow: var(--shadow-soft);
+}
+
+.organic-programme-panel {
+  border-radius: 34px;
+  border: 1.5px solid var(--color-natural-border);
+  box-shadow: var(--shadow-soft);
+}
+
+.btn-leo-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 52px;
+  padding: 12px 26px;
+  border-radius: 36px;
+  background-color: var(--color-garden-green);
+  color: var(--color-pure-white);
+  font-weight: 700;
+  font-size: 1rem;
+  border: 2px solid var(--color-garden-green);
+  transition: transform 0.22s ease, background-color 0.22s ease, box-shadow 0.22s ease;
+  cursor: pointer;
+}
+
+.btn-leo-primary:hover {
+  background-color: var(--color-deep-woodland);
+  border-color: var(--color-deep-woodland);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px -6px rgba(41, 74, 55, 0.3);
+}
+
+.btn-leo-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 52px;
+  padding: 12px 24px;
+  border-radius: 32px;
+  background-color: var(--color-cloud-white);
+  color: var(--color-garden-green);
+  font-weight: 700;
+  font-size: 1rem;
+  border: 2px solid var(--color-garden-green);
+  transition: transform 0.22s ease, background-color 0.22s ease;
+  cursor: pointer;
+}
+
+.btn-leo-secondary:hover {
+  background-color: var(--color-pistachio);
+  color: var(--color-deep-woodland);
+  transform: translateY(-2px);
+}
+
+.btn-leo-apricot {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 50px;
+  padding: 12px 24px;
+  border-radius: 32px;
+  background-color: var(--color-soft-apricot);
+  color: var(--color-deep-woodland);
+  font-weight: 800;
+  font-size: 0.98rem;
+  border: 2px solid #e79e72;
+  transition: transform 0.22s ease, background-color 0.22s ease;
+  cursor: pointer;
+}
+
+.btn-leo-apricot:hover {
+  background-color: #f0a477;
+  transform: translateY(-2px);
+}
